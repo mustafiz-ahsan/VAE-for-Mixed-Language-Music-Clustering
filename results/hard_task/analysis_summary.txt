@@ -1,0 +1,57 @@
+================================================================================
+HARD TASK: Beta-VAE Analysis Summary
+================================================================================
+
+Best Beta Value: 2.0
+
+================================================================================
+GENRE CLUSTERING RESULTS
+================================================================================
+
+Comparison of Beta Values:
+
+Beta-VAE (β=1.0):
+  Silhouette Score: 0.1208
+  ARI: 0.0001
+  NMI: 0.0226
+  Purity: 0.1178
+
+Beta-VAE (β=2.0):
+  Silhouette Score: 0.1426
+  ARI: -0.0000
+  NMI: 0.0203
+  Purity: 0.1216
+
+Beta-VAE (β=4.0):
+  Silhouette Score: 0.1063
+  ARI: 0.0002
+  NMI: 0.0220
+  Purity: 0.1232
+
+================================================================================
+Final Results:
+================================================================================
+
+Standard VAE:
+  Silhouette: 0.1297
+  ARI: -0.0006
+
+Beta-VAE (β=2.0):
+  Silhouette: 0.1059
+  ARI: -0.0001
+
+Improvement in Silhouette Score: -18.38%
+
+================================================================================
+LANGUAGE SEPARATION RESULTS
+================================================================================
+
+Standard VAE:
+  SVM Accuracy: 0.5035
+  Language Purity: 0.5164
+
+Beta-VAE (β=2.0):
+  SVM Accuracy: 0.4944
+  Language Purity: 0.5164
+
+Improvement in Language Classification: -1.81%

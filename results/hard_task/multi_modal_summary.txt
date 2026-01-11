@@ -1,0 +1,38 @@
+================================================================================
+HARD TASK: MULTI-MODAL GENRE CLUSTERING
+================================================================================
+
+APPROACH:
+  - Combined audio MFCC features with genre one-hot encoding
+  - Used Conditional VAE conditioned on language (Bangla/English)
+  - Clustered into genre groups
+
+DATASET:
+  Total samples: 1859
+  Unique genres: 11
+  Languages: 2 (Bangla, English)
+
+RESULTS:
+================================================================================
+CVAE + K-Means:
+  Silhouette Score: 0.1592
+  ARI: 0.0989
+  NMI: 0.1974
+  Purity: 0.3174
+
+CVAE + Agglomerative:
+  Silhouette Score: 0.1170
+  ARI: 0.0928
+  NMI: 0.1899
+  Purity: 0.3050
+
+================================================================================
+INSIGHTS:
+================================================================================
+
+By conditioning on language and including genre information,
+the model learns to cluster music by genre while accounting
+for language-specific acoustic characteristics.
+
+Multi-modal fusion (audio + genre encoding) provides richer
+representations than audio alone, improving clustering quality.

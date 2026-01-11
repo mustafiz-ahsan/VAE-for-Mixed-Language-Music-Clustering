@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - exclude large binary files but keep important ones
+*.pth
+*.npy
+
+# Keep important text files
+!requirements.txt
+!README.md
+!*.py
+!*.yaml
+!*.yml
+
+# Exclude large data and results folders (uncomment if needed)
+# results/
+# data/
